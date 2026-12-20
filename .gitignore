@@ -4,3 +4,8 @@ node_modules/
 .vite/
 coverage/
 *.log
+
+# Large generated/build artifacts (added during repo cleanup 2026-12-20)
+dist/
+reference/shots/
+reference/frames/
